@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.pyinstaller/
+build/
+dist/
+
+# Local files and generated artifacts
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.o
+*.swp
+a.out
+.DS_Store
+highscores.json
